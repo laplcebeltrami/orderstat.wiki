@@ -1,1 +1,1 @@
-Welcome to the orderstat wiki!
+Welcome to the topological data analysis through order statistics wiki!
